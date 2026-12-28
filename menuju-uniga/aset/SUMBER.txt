@@ -1,0 +1,8 @@
+Sumber aset Menuju UNIGA Malang
+Peta jalan dan bangunan: (c) kontributor OpenStreetMap, ODbL, https://www.openstreetmap.org/copyright
+Aspal: "Asphalt 02" oleh Rob Tuytel, Poly Haven, CC0
+Rumput: "Sparse Grass" oleh Amal Kumar, Poly Haven, CC0 (warna disesuaikan)
+Plester: diolah dari "Dirt Aerial 02" oleh Rob Tuytel, Poly Haven, CC0
+Bata: Bricks076A, ambientCG, CC0
+Langit HDR: The Sky Is On Fire, Industrial Sunset Puresky, Evening Road 01 Puresky, Umhlanga Sunrise, Poly Haven, CC0
+Logo, lambang, dan Sigaya: Universitas Gajayana Malang, https://identitas.unigamalang.ac.id
